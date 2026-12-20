@@ -20,7 +20,7 @@ export const contacts = [
 ]
 
 export const education = [
-  { title: 'S1 Teknik Informatika', place: 'Universitas Contoh', period: '2025 - sekarang', location: 'Prabumulih, Sumatera Selatan', note: 'Semester 3' },
+  { title: 'S1 Teknik Informatika', place: 'Universitas Sriwijaya', period: '2025 - sekarang', location: 'Prabumulih, Sumatera Selatan', note: 'Semester 3' },
   { title: 'SMA Negeri 3 Prabumulih', period: '2022 - 2025', location: 'Prabumulih, Sumatera Selatan', note: '' },
 ]
 
