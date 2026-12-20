@@ -11,7 +11,7 @@
   <script>
     try {
       const t = localStorage.getItem('theme')
-      const dark = t ? t === 'dark' : true
+      const dark = t ? t === 'dark' : false
       document.documentElement.classList.toggle('dark', dark)
     } catch (e) {}
   </script>
