@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rahman Novirizal Iskandar | Mahasiswa Teknik Informatika</title>
+  <meta name="description" content="Portofolio mahasiswa Teknik Informatika: proyek, keahlian, dan pengalaman." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    try {
+      const t = localStorage.getItem('theme')
+      const dark = t ? t === 'dark' : true
+      document.documentElement.classList.toggle('dark', dark)
+    } catch (e) {}
+  </script>
+</head>
+<body class="bg-white text-neutral-900 dark:bg-[#05030f] dark:text-neutral-100">
+  <div id="progress" class="fixed left-0 top-0 z-50 h-0.5 w-full origin-left scale-x-0 bg-accent"></div>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
