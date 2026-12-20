@@ -1,4 +1,3 @@
-/** Tab yang dapat diakses keyboard: klik, panah kiri/kanan. */
 export function tabs(list) {
   const items = [...list.querySelectorAll('[role="tab"]')]
 
