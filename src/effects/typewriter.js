@@ -12,7 +12,6 @@ export function typewriter(el, text, { speed = 90, delay = 0 } = {}) {
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
-/** Mengetik, menahan, menghapus, lalu mengulang tanpa henti. `onFirst` dipanggil setelah ketikan pertama selesai. */
 export async function typeLoop(el, text, { speed = 85, hold = 2600, onFirst } = {}) {
   await typewriter(el, text, { speed, delay: 700 })
   onFirst?.()
@@ -27,7 +26,6 @@ export async function typeLoop(el, text, { speed = 85, hold = 2600, onFirst } = 
   }
 }
 
-/** Mengetik setiap elemen [data-type] satu kali, saat kotaknya pertama terlihat. */
 export function typeOnView(root = document) {
   const observer = new IntersectionObserver((entries) => {
     entries.filter((e) => e.isIntersecting).forEach(({ target }) => {
