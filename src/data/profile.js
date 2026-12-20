@@ -25,7 +25,7 @@ export const education = [
 ]
 
 export const skills = [
-  'HTML', 'CSS', 'JavaScript', 'Java', 'Python', 'MySQL','ReactJS','Godot'
+  'HTML', 'CSS', 'JavaScript', 'Java', 'Python', 'MySQL','ReactJS','Godot', 'Unity'
 ]
 
 export const achievements = []
