@@ -1,5 +1,3 @@
-
-/** Mengetik teks huruf demi huruf ke dalam elemen. Mengembalikan Promise yang selesai saat teks lengkap. */
 export function typewriter(el, text, { speed = 90, delay = 0 } = {}) {
   return new Promise((resolve) => {
     let i = 0
