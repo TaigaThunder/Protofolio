@@ -1,7 +1,7 @@
-/** Validasi form kontak lalu membuka aplikasi email dengan isi yang sudah terisi. */
 export function initContact(email) {
   const form = document.getElementById('contact-form')
   const status = document.getElementById('form-status')
+  const encode = encodeURIComponent
 
   form.addEventListener('submit', (e) => {
     e.preventDefault()
@@ -10,9 +10,19 @@ export function initContact(email) {
       status.textContent = 'Isi semua kolom dengan benar, termasuk format email.'
       return
     }
-    const subject = encodeURIComponent(`Pesan dari ${data.name}`)
-    const body = encodeURIComponent(`${data.message}\n\n${data.name} (${data.email})`)
-    location.href = `mailto:${email}?subject=${subject}&body=${body}`
-    status.textContent = 'Membuka aplikasi email. Tekan kirim di sana.'
+
+    const subject = `Pesan dari ${data.name}`
+    const body = `${data.message}\n\n${data.name} (${data.email})`
+    const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${encode(email)}&su=${encode(subject)}&body=${encode(body)}`
+    const mailto = `mailto:${email}?subject=${encode(subject)}&body=${encode(body)}`
+
+    window.open(gmail, '_blank', 'noopener,noreferrer')
+
+    const fallback = Object.assign(document.createElement('a'), {
+      href: mailto,
+      textContent: 'buka di aplikasi email',
+      className: 'underline text-accent',
+    })
+    status.replaceChildren('Gmail dibuka di tab baru. Tekan kirim di sana. Tidak memakai Gmail? ', fallback)
   })
 }
